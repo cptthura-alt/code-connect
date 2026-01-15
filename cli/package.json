@@ -85,7 +85,7 @@
     "ts-jest": "^29.2.5",
     "ts-loader": "^9.5.1",
     "tsx": "^4.11.0",
-    "webpack": "5.91.0",
+    "webpack": "5.94.0",
     "webpack-cli": "5.1.4"
   },
   "dependencies": {
@@ -110,7 +110,7 @@
     "strip-ansi": "^6.0.0",
     "ts-morph": "^27.0.0",
     "typescript": "5.9.3",
-    "undici": "^5.29.0",
+    "undici": "^7.18.2",
     "zod": "3.25.58",
     "zod-validation-error": "^3.2.0"
   }
