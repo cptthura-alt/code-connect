@@ -85,7 +85,7 @@
     "ts-jest": "^29.2.5",
     "ts-loader": "^9.5.1",
     "tsx": "^4.11.0",
-    "webpack": "5.91.0",
+    "webpack": "5.104.1",
     "webpack-cli": "5.1.4"
   },
   "dependencies": {
@@ -101,8 +101,8 @@
     "find-up": "^5.0.0",
     "glob": "^10.3.10",
     "jsdom": "^24.1.1",
-    "lodash": "4.17.21",
-    "minimatch": "^9.0.3",
+    "lodash": "4.17.23",
+    "minimatch": "^10.2.2",
     "ora": "^5.4.1",
     "parse5": "^7.1.2",
     "prettier": "^2.8.8",
@@ -110,7 +110,7 @@
     "strip-ansi": "^6.0.0",
     "ts-morph": "^27.0.0",
     "typescript": "5.9.3",
-    "undici": "^5.29.0",
+    "undici": "^7.22.0",
     "zod": "3.25.58",
     "zod-validation-error": "^3.2.0"
   }
